@@ -1,0 +1,1 @@
+export const DB_NAME = "Zomato_or_Reel"
