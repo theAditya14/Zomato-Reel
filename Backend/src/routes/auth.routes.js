@@ -1,8 +1,10 @@
 const express = require('express');
+const registerUser = require('../controllers/auth.controller.js')
 
 
 const router = express.Router();
 
 
-router.post('/user/register',)
+router.post('/user/register',registerUser)
 
+module.exports = router
